@@ -24,10 +24,11 @@ I like taking things apart to see how they work, so most of these are about what
 
 | | Project | What happened |
 |---|---|---|
-| 📉 | [Gradient descent from scratch](https://github.com/aehabv/Building-Gradient-Descent-Methods-from-Scratch) | I wrote Momentum, NAG, AdaGrad, RMSProp, Adam and BFGS in plain NumPy to see what training really does. On a small regression problem BFGS got there in 43 steps. Adam needed 388. |
-| 🗣️ | [Hate speech in Arabic tweets](https://github.com/aehabv/Hate-Speech-Detection-on-Arabic-Tweets) | Team project for the OSACT 2022 shared task. We fine-tuned MARBERT and got F1 scores of 88% for offensive language and 92% for hate speech. |
-| 🏗️ | [Cement strength prediction](https://github.com/aehabv/Cement-Strength-Prediction-with-PySpark) | Linear regression, trees and gradient boosting in PySpark. The linear model hit a test RMSE of 7.65 MPa (R² 0.78). Age, cement and water mattered most. |
-| 🕵️ | [Fake job posting detector](https://github.com/aehabv/Indeed-fake-job-posting-prediction) | Spotting scam listings when only 5% of the data is fraud. |
+| 📉 | [Gradient descent from scratch](https://github.com/aehabv/Building-Gradient-Descent-Methods-from-Scratch) | I wrote Momentum, NAG, AdaGrad, RMSProp, Adam and BFGS in plain NumPy to see what training really does. On a small regression problem BFGS got there in 43 steps. Adam needed 388. I also tried Newton's method on x²y, which has no minimum, and every optimiser still said it found one. |
+| 📊 | [Statistical inference from scratch](https://github.com/aehabv/Statistical-Inference-from-Scratch) | Hypothesis tests, confidence intervals, chi-square and ANOVA worked out by hand first, then checked against SciPy. My CLT simulation lands right on σ²/n. |
+| 🗣️ | [Hate speech in Arabic tweets](https://github.com/aehabv/Hate-Speech-Detection-on-Arabic-Tweets) | Team project for the OSACT 2022 shared task. We fine-tuned MARBERT and got F1 scores of 88% for offensive language and 93% for hate speech. |
+| 🏗️ | [Cement strength prediction](https://github.com/aehabv/Cement-Strength-Prediction-with-PySpark) | Linear regression, trees and gradient boosting in PySpark. Gradient boosting won with a test RMSE of 6.77 MPa, against 7.64 for plain linear regression. Age, cement and water mattered most. |
+| 🕵️ | [Fake job posting detector](https://github.com/aehabv/Indeed-fake-job-posting-prediction) | Spotting scam listings when only 5% of the data is fraud. The best model (random forest) is right 81% of the time when it flags a post, but catches only 26% of the fakes. Good reminder that ROC-AUC alone hides a lot. |
 | 🎭 | [Face generation with a DCGAN](https://github.com/aehabv/Face-Generation-using-GANs) | A PyTorch GAN that learns to dream up faces from CelebA. |
 | 📚 | [Arabic book search and Q&A](https://github.com/aehabv/Arabic-Book-Recommendation-and-Question-Answering-System) | Team project. We scraped a book site, cleaned and lemmatised the Arabic text, and predicted book categories with 73% accuracy. |
 
